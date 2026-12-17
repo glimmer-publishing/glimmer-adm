@@ -169,7 +169,7 @@ export default defineType({
       name: 'bonusChapterScreens',
       title: 'Бонусний розділ (скріншоти)',
       description:
-        'Необовʼязково. Якщо заповнено - на сторінці книги зʼявиться кнопка "Читати бонусний розділ".',
+        'Якщо заповнено - на сторінці книги зʼявиться кнопка "Читати бонусний розділ".',
       type: 'array',
       of: [{type: 'image', options: {hotspot: true}}],
     }),
