@@ -166,6 +166,14 @@ export default defineType({
       of: [{type: 'image', options: {hotspot: true}}],
     }),
     defineField({
+      name: 'bonusChapterScreens',
+      title: 'Бонусний розділ (скріншоти)',
+      description:
+        'Необовʼязково. Якщо заповнено - на сторінці книги зʼявиться кнопка "Читати бонусний розділ".',
+      type: 'array',
+      of: [{type: 'image', options: {hotspot: true}}],
+    }),
+    defineField({
       name: 'reviews',
       title: 'Відгуки',
       type: 'array',
